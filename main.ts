@@ -5,7 +5,7 @@
 // compact data.js the static dashboard reads. Last it writes /output/dossier.json with the
 // vendored make.fun library, so the judge reads the same bytes this program produced.
 //
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input input/snapshot.json
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../input/snapshot.json
 //
 // Standard library only, no network, no browser. The run is deterministic: three runs are
 // byte-identical, and the page recomputes the board's numbers in the browser from data.js.
